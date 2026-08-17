@@ -10,7 +10,7 @@ namespace laboratorio_git_csharp
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Holaaaaaaaaaaaaaaaaaaa team");
+            Console.WriteLine("Hola equipo");
         }
     }
 }
