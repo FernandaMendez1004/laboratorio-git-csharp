@@ -1,0 +1,7 @@
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\bin\Debug\laboratorio-git-csharp.exe.config
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\bin\Debug\laboratorio-git-csharp.exe
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\bin\Debug\laboratorio-git-csharp.pdb
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\obj\Debug\laboratorio-git-csharp.csproj.AssemblyReference.cache
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\obj\Debug\laboratorio-git-csharp.csproj.CoreCompileInputs.cache
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\obj\Debug\laboratorio-git-csharp.exe
+C:\Users\verno\source\repos\laboratorio-git-csharp\laboratorio-git-csharp\obj\Debug\laboratorio-git-csharp.pdb
